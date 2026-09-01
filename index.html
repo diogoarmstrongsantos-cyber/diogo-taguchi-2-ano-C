@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Netflix Séries | As melhores séries da atualidade</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">NETFLIX<span>SÉRIES</span></div>
+
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#series">Séries</a>
+            <a href="#feedback">Feedback</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="inicio">
+            <div class="hero-content">
+                <span class="tag">🔥 EM ALTA</span>
+
+                <h1>As melhores séries da atualidade</h1>
+
+                <p>
+                    Descubra séries incríveis para assistir na Netflix.
+                    Selecionamos títulos populares, premiados e que estão
+                    conquistando o público.
+                </p>
+
+                <a href="#series" class="btn">Explorar séries</a>
+            </div>
+        </section>
+
+
+        <!-- SÉRIES -->
+        <section class="series-section" id="series">
+
+            <div class="section-title">
+                <span>⭐ NOSSA SELEÇÃO</span>
+                <h2>Melhores séries para assistir</h2>
+                <p>Confira algumas das séries que merecem entrar na sua lista.</p>
+            </div>
+
+            <div class="series-grid">
+
+                <!-- Stranger Things -->
+                <article class="card">
+                    <img
+                        src="https://image.tmdb.org/t/p/w780/x2LSRK2Cm7MZhjluni1msVJ3wDF.jpg"
+                        alt="Stranger Things">
+
+                    <div class="card-content">
+                        <span class="category">Ficção • Terror</span>
+
+                        <h3>Stranger Things</h3>
+
+                        <div class="rating">
+                            ⭐ 9.0
+                        </div>
+
+                        <p>
+                            Um grupo de amigos enfrenta acontecimentos
+                            sobrenaturais em uma pequena cidade.
+                        </p>
+
+                        <button onclick="darNota('Stranger Things')">
+                            ⭐ Dar minha nota
+                        </button>
+                    </div>
+                </article>
+
+
+                <!-- Wandinha -->
+                <article class="card">
+                    <img
+                        src="https://image.tmdb.org/t/p/w780/9PFonBhy4cQy7Jz20NpMygczOkv.jpg"
+                        alt="Wandinha">
+
+                    <div class="card-content">
+                        <span class="category">Comédia • Fantasia</span>
+
+                        <h3>Wandinha</h3>
+
+                        <div class="rating">
+                            ⭐ 8.5
+                        </div>
+
+                        <p>
+                            Wandinha Addams investiga mistérios enquanto
+                            estuda na Academia Nunca Mais.
+                        </p>
+
+                        <button onclick="darNota('Wandinha')">
+                            ⭐ Dar minha nota
+                        </button>
+                    </div>
+                </article>
+
+
+                <!-- The Witcher -->
+                <article class="card">
+                    <img
+                        src="https://image.tmdb.org/t/p/w780/cZ0d3rtvXPVvuiOQ9wH6c4c2Q0f.jpg"
+                        alt="The Witcher">
+
+                    <div class="card-content">
+                        <span class="category">Fantasia • Ação</span>
+
+                        <h3>The Witcher</h3>
+
+                        <div class="rating">
+                            ⭐ 8.2
+                        </div>
+
+                        <p>
+                            Geralt de Rívia, um caçador de monstros,
+                            percorre um mundo repleto de perigos.
+                        </p>
+
+                        <button onclick="darNota('The Witcher')">
+                            ⭐ Dar minha nota
+                        </button>
+                    </div>
+                </article>
+
+
+                <!-- Round 6 -->
+                <article class="card">
+                    <img
+                        src="https://image.tmdb.org/t/p/w780/1QdXdRYfktUSONkl1oD5gc6gHcZ.jpg"
+                        alt="Round 6">
+
+                    <div class="card-content">
+                        <span class="category">Drama • Suspense</span>
+
+                        <h3>Round 6</h3>
+
+                        <div class="rating">
+                            ⭐ 8.6
+                        </div>
+
+                        <p>
+                            Centenas de pessoas entram em uma competição
+                            misteriosa por um prêmio milionário.
+                        </p>
+
+                        <button onclick="darNota('Round 6')">
+                            ⭐ Dar minha nota
+                        </button>
+                    </div>
+                </article>
+
+
+                <!-- Bridgerton -->
+                <article class="card">
+                    <img
+                        src="https://image.tmdb.org/t/p/w780/luoKpgVwi1E5nqQsi7W0UuE7Q8S.jpg"
+                        alt="Bridgerton">
+
+                    <div class="card-content">
+                        <span class="category">Romance • Drama</span>
+
+                        <h3>Bridgerton</h3>
+
+                        <div class="rating">
+                            ⭐ 8.0
+                        </div>
+
+                        <p>
+                            Romance, segredos e intrigas entre famílias
+                            durante a alta sociedade londrina.
+                        </p>
+
+                        <button onclick="darNota('Bridgerton')">
+                            ⭐ Dar minha nota
+                        </button>
+                    </div>
+                </article>
+
+
+                <!-- Black Mirror -->
+                <article class="card">
+                    <img
+                        src="https://image.tmdb.org/t/p/w780/7PRddO7z7mcPi21nZTCMGShAyy1.jpg"
+                        alt="Black Mirror">
+
+                    <div class="card-content">
+                        <span class="category">Ficção • Suspense</span>
+
+                        <h3>Black Mirror</h3>
+
+                        <div class="rating">
+                            ⭐ 8.7
+                        </div>
+
+                        <p>
+                            Histórias independentes que exploram os lados
+                            sombrios da tecnologia e da sociedade.
+                        </p>
+
+                        <button onclick="darNota('Black Mirror')">
+                            ⭐ Dar minha nota
+                        </button>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- DESTAQUE -->
+        <section class="highlight">
+
+            <div class="highlight-content">
+                <span>🎬 PARA MARATONAR</span>
+
+                <h2>Qual série você vai assistir hoje?</h2>
+
+                <p>
+                    Prepare a pipoca, escolha sua série favorita e aproveite
+                    uma boa maratona.
+                </p>
+
+                <a href="#feedback" class="btn">Deixar feedback</a>
+            </div>
+
+        </section>
+
+
+        <!-- FEEDBACK -->
+        <section class="feedback-section" id="feedback">
+
+            <div class="section-title">
+                <span>💬 SUA OPINIÃO</span>
+
+                <h2>Deixe seu feedback</h2>
+
+                <p>
+                    Conte para nós qual é a sua série favorita.
+                </p>
+            </div>
+
+            <form class="feedback-form" onsubmit="enviarFeedback(event)">
+
+                <label for="nome">Seu nome</label>
+                <input
+                    type="text"
+                    id="nome"
+                    placeholder="Digite seu nome"
+                    required
+                >
+
+                <label for="serie">Sua série favorita</label>
+                <select id="serie" required>
+                    <option value="">Selecione uma série</option>
+                    <option>Stranger Things</option>
+                    <option>Wandinha</option>
+                    <option>The Witcher</option>
+                    <option>Round 6</option>
+                    <option>Bridgerton</option>
+                    <option>Black Mirror</option>
+                </select>
+
+                <label for="mensagem">Seu comentário</label>
+                <textarea
+                    id="mensagem"
+                    rows="5"
+                    placeholder="O que você achou?"
+                    required
+                ></textarea>
+
+                <button type="submit" class="submit-btn">
+                    Enviar feedback
+                </button>
+
+            </form>
+
+            <div id="mensagem-sucesso"></div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <div class="logo">NETFLIX<span>SÉRIES</span></div>
+
+        <p>
+            Site desenvolvido para apresentar algumas das séries mais
+            populares da atualidade.
+        </p>
+
+        <p class="copyright">
+            © 2026 Netflix Séries • Projeto educacional
+        </p>
+    </footer>
+
+
+    <script>
+        function darNota(serie) {
+            const nota = prompt(
+                `Qual nota você dá para ${serie}? (0 a 10)`
+            );
+
+            if (nota !== null && nota !== "") {
+
+                const numero = Number(nota);
+
+                if (numero >= 0 && numero <= 10) {
+                    alert(
+                        `Obrigado! Você deu nota ${numero} para ${serie}. ⭐`
+                    );
+                } else {
+                    alert("Digite uma nota entre 0 e 10.");
+                }
+            }
+        }
+
+
+        function enviarFeedback(event) {
+            event.preventDefault();
+
+            const nome = document.getElementById("nome").value;
+            const serie = document.getElementById("serie").value;
+
+            const mensagem = document.getElementById("mensagem-sucesso");
+
+            mensagem.innerHTML =
+                `Obrigado, <strong>${nome}</strong>! ❤️<br>
+                Seu feedback sobre <strong>${serie}</strong> foi enviado com sucesso.`;
+
+            mensagem.classList.add("show");
+
+            document.querySelector(".feedback-form").reset();
+        }
+    </script>
+
+</body>
+</html>
